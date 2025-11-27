@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+    
+</head>
+<body>
+    <h1>Café Paris</h1>
+<p id="eslogan">Un momento de relax</p>
+<ul>
+    <a href="index.html"><li>Principal</li></a>
+    <a href="carta.html"><li>Nuestra Carta</li></a>
+    <a href="contacto.html"><li>Contácte con nosotros</li></a>
+
+</ul>
+<h2>Contácte con Nosotros</h2>
+<form action="procesacontacto.php">
+<fieldset>
+    <p>
+    <label for="nombre-apellidos">Nombre y Apellidos: </label>
+    <input type="text" required placeholder="Escriba su nombre completo" name="nombre y ape" id="nombre-apellidos">
+    </p>
+     <p>
+    <label for="fecha-nacimiento">Fecha de nacimiento: </label>
+    <input type="date" name="nacimiento" id="fecha-nacimiento">
+    </p>
+     <p>
+
+        <label for="Suele consumir:">Suele consumir: </label>
+        <label for="cafe">Café</label>
+    <input type="radio" name="consume" id="cafe" value="C">
+    <label for="te">Té</label>
+    <input type="radio" name="consume" id="te" value="T">
+    <label for="Ambos">Ambos</label>
+    <input type="radio" name="consume" id="Ambos" value="A">
+    </p>
+    <label for="cafe-dia">Números de café al día: </label>
+    <input type="number" name="cafe al dia" id="cafe-dia" min="1" max="5">
+    </p>
+
+    
+    
+  <p>
+    <label for="">Seleccione su Cafetería: </label> <select name="Seleccione su Cafetería" id="seleccion">
+    <option value="sv">Sevilla</option>
+    <option value="brc">Barcelona</option>
+    <option value="Mdr" selected>Madrid</option>
+    </select>
+    </p>
+    <p>
+    <input type="checkbox" checked name="recibir información" id="recibir-info"><label for="recibir-info">Deseo recibir información sobre novedades y ofertas</label> 
+    </p>
+    
+    <input type="submit" name="enviar" id="enviar" value="Enviar">
+<input type="reset" name="reset" id="reset" value="Reiniciar">
+</fieldset>
+
+
+
+
+
+</form>
+</body>
+</html>
